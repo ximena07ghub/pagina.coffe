@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Olivar | Cafetería artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="paper">
+  <header id="header">
+    <div class="container nav">
+      <a href="#inicio" class="logo" aria-label="Café Olivar">Café <span>Olivar</span></a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#reservas">Reservas</a></li>
+        </ul>
+      </nav>
+
+      <a href="#reservas" class="btn btn-out nav-cta">Reservar</a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menú" aria-controls="navLinks" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <p class="pretitle reveal">Tostado artesanal &middot; Desde 2014</p>
+        <h1 class="reveal">Un rincón <em>cálido</em><br>para cada taza.</h1>
+        <p class="reveal">Café de especialidad, repostería casera y un ambiente sereno donde el tiempo se disfruta sin prisa. Bienvenido a tu nuevo lugar favorito.</p>
+        <div class="hero-btns reveal">
+          <a href="#menu" class="btn btn-terra">Ver el menú</a>
+          <a href="#reservas" class="btn btn-out">Reservar mesa</a>
+        </div>
+      </div>
+      <div class="scroll-ind" aria-hidden="true">
+        <span>Descubre</span>
+        <span class="line"></span>
+      </div>
+    </section>
+
+    <section class="exp" id="experiencia">
+      <div class="container exp-grid">
+        <div class="exp-img reveal">
+          <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?q=80&w=900&auto=format&fit=crop" alt="Interior de una cafetería artesanal">
+          <div class="badge">
+            <span class="num">10</span>
+            <small>Años de oficio</small>
+          </div>
+        </div>
+
+        <div class="exp-text reveal">
+          <span class="sec-tag">Nuestra esencia</span>
+          <h2>Donde el café se convierte en ritual</h2>
+          <p>En Café Olivar creemos en lo hecho a mano. Seleccionamos granos de pequeños productores, los tostamos en casa y los servimos con dedicación. Cada detalle, desde la madera de las mesas hasta el aroma que recibe a la entrada, está pensado para que te quedes un rato más.</p>
+          <p>Un espacio tranquilo y luminoso, ideal tanto para trabajar con calma como para reencontrarte con quienes quieres.</p>
+
+          <div class="exp-features">
+            <article class="feat">
+              <div class="ic" aria-hidden="true">🌱</div>
+              <h3>Grano de origen</h3>
+              <p>Comercio justo y tueste propio.</p>
+            </article>
+            <article class="feat">
+              <div class="ic" aria-hidden="true">🥐</div>
+              <h3>Repostería casera</h3>
+              <p>Horneada cada mañana.</p>
+            </article>
+            <article class="feat">
+              <div class="ic" aria-hidden="true">🪑</div>
+              <h3>Espacios cómodos</h3>
+              <p>Wifi, enchufes y calma.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Carta destacada</span>
+          <h2>Nuestras especialidades</h2>
+          <p>Una selección de favoritos, preparados con técnica e ingredientes de temporada.</p>
+        </div>
+
+        <div class="menu-grid">
+          <div class="menu-col reveal">
+            <h3><span aria-hidden="true">☕</span> Café de especialidad</h3>
+            <div class="menu-item">
+              <div class="mi-info">
+                <h4>Espresso Olivar</h4>
+                <p>Notas a cacao y caramelo</p>
+              </div>
+              <span class="mi-price">2.80€</span>
+            </div>
+            <div class="menu-item">
+              <div class="mi-info">
+                <h4>Flat White</h4>
+                <p>Doble ristretto y leche sedosa</p>
+              </div>
+              <span class="mi-price">3.50€</span>
+            </div>
+            <div class="menu-item">
+              <div class="mi-info">
+                <h4>Latte de cardamomo</h4>
+                <p>Especiado, suave y aromático</p>
+              </div>
+              <span class="mi-price">3.90€</span>
+            </div>
+            <div class="menu-item">
+              <div class="mi-info">
+                <h4>Cold brew artesanal</h4>
+                <p>12 horas de infusión en frío</p>
+              </div>
+              <span class="mi-price">4.20€</span>
+            </div>
+          </div>
+
+          <div class="menu-col reveal">
+            <h3><span aria-hidden="true">🥐</span> Repostería y bocados</h3>
+            <div class="menu-item">
+              <div class="mi-info">
+                <h4>Croissant de mantequilla</h4>
+                <p>Hojaldre francés recién horneado</p>
+              </div>
+              <span class="mi-price">2.50€</span>
+            </div>
+            <div class="menu-item">
+              <div class="mi-info">
+                <h4>Banana bread</h4>
+                <p>Con nueces y un toque de canela</p>
+              </div>
+              <span class="mi-price">3.40€</span>
+            </div>
+            <div class="menu-item">
+              <div class="mi-info">
+                <h4>Tarta de zanahoria</h4>
+                <p>Frosting de queso crema</p>
+              </div>
+              <span class="mi-price">4.10€</span>
+            </div>
+            <div class="menu-item">
+              <div class="mi-info">
+                <h4>Tostada de aguacate</h4>
+                <p>Pan de masa madre y aceite de oliva</p>
+              </div>
+              <span class="mi-price">5.80€</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="galeria">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Galería</span>
+          <h2>Latte art y rincones</h2>
+          <p>Pequeños instantes que cuentan quiénes somos.</p>
+        </div>
+
+        <div class="gal-grid">
+          <figure class="gal-item tall reveal">
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600&auto=format&fit=crop" alt="Latte art en una taza">
+            <figcaption class="cap">Latte art del día</figcaption>
+          </figure>
+          <figure class="gal-item wide reveal">
+            <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?q=80&w=800&auto=format&fit=crop" alt="Mesa de trabajo en una cafetería">
+            <figcaption class="cap">Rincón de trabajo</figcaption>
+          </figure>
+          <figure class="gal-item reveal">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600&auto=format&fit=crop" alt="Cappuccino servido en taza">
+            <figcaption class="cap">Cappuccino</figcaption>
+          </figure>
+          <figure class="gal-item reveal">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=600&auto=format&fit=crop" alt="Granos de café frescos">
+            <figcaption class="cap">Grano fresco</figcaption>
+          </figure>
+          <figure class="gal-item reveal">
+            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=600&auto=format&fit=crop" alt="Pasteles servidos en cafetería">
+            <figcaption class="cap">Dulce momento</figcaption>
+          </figure>
+          <figure class="gal-item wide reveal">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop" alt="Taza de café sobre una mesa">
+            <figcaption class="cap">Pausa de tarde</figcaption>
+          </figure>
+          <figure class="gal-item reveal">
+            <img src="https://images.unsplash.com/photo-1500423079914-b65af272b8db?q=80&w=600&auto=format&fit=crop" alt="Barista preparando café">
+            <figcaption class="cap">Cada taza, a mano</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="ambient" aria-label="Frase de Café Olivar">
+      <div class="container reveal">
+        <blockquote>“La buena vida empieza con un buen café y un lugar tranquilo donde saborearlo.”</blockquote>
+        <p class="auth">Filosofía Café Olivar</p>
+      </div>
+    </section>
+
+    <section class="cta" id="reservas">
+      <div class="container">
+        <div class="cta-box reveal paper">
+          <span class="sec-tag">Te esperamos</span>
+          <h2>Reserva tu mesa o<br><em>pide para llevar</em></h2>
+          <p>Asegura tu rincón favorito o lleva el aroma de Olivar contigo. Abrimos todos los días de 8:00 a 21:00.</p>
+          <a href="mailto:hola@cafeolivar.com?subject=Reserva%20en%20Caf%C3%A9%20Olivar" class="btn btn-terra">Reservar ahora</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div class="foot-col">
+          <a href="#inicio" class="foot-logo">Café <span>Olivar</span></a>
+          <p>Café de especialidad, repostería artesanal y un ambiente sereno en el corazón del barrio.</p>
+          <div class="socials" aria-label="Redes sociales">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="X">x</a>
+          </div>
+        </div>
+
+        <div class="foot-col">
+          <h3>Horario</h3>
+          <p>Lun - Vie &middot; 8:00 - 21:00</p>
+          <p>Sábado &middot; 9:00 - 22:00</p>
+          <p>Domingo &middot; 9:00 - 18:00</p>
+        </div>
+
+        <div class="foot-col">
+          <h3>Enlaces</h3>
+          <a href="#menu">Menú</a>
+          <a href="#galeria">Galería</a>
+          <a href="#experiencia">Sobre nosotros</a>
+          <a href="#reservas">Reservas</a>
+        </div>
+
+        <div class="foot-col">
+          <h3>Visítanos</h3>
+          <p>Calle del Olivo 24, Madrid</p>
+          <p><a href="mailto:hola@cafeolivar.com">hola@cafeolivar.com</a></p>
+          <p><a href="tel:+34911234567">+34 911 234 567</a></p>
+        </div>
+      </div>
+
+      <div class="foot-bot">© <span id="currentYear">2026</span> Café Olivar &middot; Hecho con cariño y cafeína ☕</div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
